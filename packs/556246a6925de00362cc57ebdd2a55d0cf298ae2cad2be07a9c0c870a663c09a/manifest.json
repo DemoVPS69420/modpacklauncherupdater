@@ -1,0 +1,386 @@
+{
+  "name": "NotASusModpack",
+  "version": "1.0.0",
+  "minecraft": "1.21.11",
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "files": [
+    {
+      "path": "mods/BadOptimizations-3.0.1-1.21.10-11.jar",
+      "url": "https://cdn.modrinth.com/data/g96Z4WVZ/versions/v0MMPMmh/BadOptimizations-3.0.1-1.21.10-11.jar",
+      "sha1": "e446f18ea34fe5ac43287fcfd612b4afa77d20c9",
+      "size": 130191,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/e446f18ea34fe5ac43287fcfd612b4afa77d20c9"
+      ]
+    },
+    {
+      "path": "mods/CrashAssistant-fabric-1.21.5-1.21.11-1.11.12.jar",
+      "url": "https://cdn.modrinth.com/data/ix1qq8Ux/versions/j2E0IeRG/CrashAssistant-fabric-1.21.5-1.21.11-1.11.12.jar",
+      "sha1": "73327226f279787a5a872f5709d8902a4dfa8bb2",
+      "size": 3492588,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/73327226f279787a5a872f5709d8902a4dfa8bb2"
+      ]
+    },
+    {
+      "path": "mods/ImmediatelyFast-Fabric-1.14.3+1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/4EwhsTu7/ImmediatelyFast-Fabric-1.14.3%2B1.21.11.jar",
+      "sha1": "43e451464f979bdf9ff4ac288b358a2f91b79ed8",
+      "size": 302709,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/43e451464f979bdf9ff4ac288b358a2f91b79ed8"
+      ]
+    },
+    {
+      "path": "mods/MouseTweaks-fabric-mc1.21.11-2.30.jar",
+      "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/i1duwnJl/MouseTweaks-fabric-mc1.21.11-2.30.jar",
+      "sha1": "86515de45fe960bd717deea0954055106e857b81",
+      "size": 75618,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/86515de45fe960bd717deea0954055106e857b81"
+      ]
+    },
+    {
+      "path": "mods/cwb-5.0.0+1.21.11.fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ETlrkaYF/versions/AUqG5Vea/cwb-5.0.0%2B1.21.11.fabric.jar",
+      "sha1": "3097e866abb675d73d9ec3b00f43078d6e8ae831",
+      "size": 88896,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/3097e866abb675d73d9ec3b00f43078d6e8ae831"
+      ]
+    },
+    {
+      "path": "mods/entityculling-fabric-1.12.2-mc1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/bTu42fvx/entityculling-fabric-1.12.2-mc1.21.11.jar",
+      "sha1": "6e3ea8f9c8bc14ac91328314f4b270b6cf6927ab",
+      "size": 1543912,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/6e3ea8f9c8bc14ac91328314f4b270b6cf6927ab"
+      ]
+    },
+    {
+      "path": "mods/essential_commands-0.38.6-mc1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/6VdDUivB/versions/3s9XXmZa/essential_commands-0.38.6-mc1.21.11.jar",
+      "sha1": "c10c608f7adfd566fa2908deb16fd761fe399e8b",
+      "size": 1616736,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/c10c608f7adfd566fa2908deb16fd761fe399e8b"
+      ]
+    },
+    {
+      "path": "mods/fabric-api-0.141.6+1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar",
+      "sha1": "c98467cbbaf4d197377266795ae015f4130d65b6",
+      "size": 2426039,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/c98467cbbaf4d197377266795ae015f4130d65b6"
+      ]
+    },
+    {
+      "path": "mods/fabrishot-1.16.4.jar",
+      "url": "https://cdn.modrinth.com/data/3qsfQtE9/versions/GLPR7u6l/fabrishot-1.16.4.jar",
+      "sha1": "e1fe184321dd305e7935f146637381bd63a29891",
+      "size": 49098,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/e1fe184321dd305e7935f146637381bd63a29891"
+      ]
+    },
+    {
+      "path": "mods/ferritecore-8.2.0-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar",
+      "sha1": "c2e2f5e008f5bc9f401dfad8ca94909917006b65",
+      "size": 80138,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/c2e2f5e008f5bc9f401dfad8ca94909917006b65"
+      ]
+    },
+    {
+      "path": "mods/lithium-fabric-0.21.4+mc1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Ow7wA0kG/lithium-fabric-0.21.4%2Bmc1.21.11.jar",
+      "sha1": "203bdcb26e97b3217b045e1182651a7d7b6462ec",
+      "size": 900462,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/203bdcb26e97b3217b045e1182651a7d7b6462ec"
+      ]
+    },
+    {
+      "path": "mods/modmenu-17.1.0-beta.1.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/apQqV0t1/modmenu-17.1.0-beta.1.jar",
+      "sha1": "7e86de95b50ccdc3ddcb9572c5eedc61e9282e72",
+      "size": 955590,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/7e86de95b50ccdc3ddcb9572c5eedc61e9282e72"
+      ]
+    },
+    {
+      "path": "mods/packetfixer-fabric-3.3.5-1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/c7m1mi73/versions/XsMMpmvW/packetfixer-fabric-3.3.5-1.21.11.jar",
+      "sha1": "087cd5f23680cacaa5841528fca815c8dbfe5999",
+      "size": 31237,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/087cd5f23680cacaa5841528fca815c8dbfe5999"
+      ]
+    },
+    {
+      "path": "mods/placeholder-api-2.8.2+1.21.10.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/qxjzQ9xY/placeholder-api-2.8.2%2B1.21.10.jar",
+      "sha1": "bbdc920ecff993148cd6e81a208536132245ce40",
+      "size": 268662,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/bbdc920ecff993148cd6e81a208536132245ce40"
+      ]
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.15-beta.2+mc1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/UzQrEoZh/sodium-fabric-0.8.15-beta.2%2Bmc1.21.11.jar",
+      "sha1": "7a6a01301d2ead55fff656da616c1083195e3a81",
+      "size": 1915380,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/7a6a01301d2ead55fff656da616c1083195e3a81"
+      ]
+    },
+    {
+      "path": "config/crash_assistant/crash_assistant_localization_overrides/README.md",
+      "url": "https://mods.kadenmegarimi.id.vn/files/fda2be339b85a2f66c558f8c842b3423c13f03a5",
+      "sha1": "fda2be339b85a2f66c558f8c842b3423c13f03a5",
+      "size": 2650,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/crash_assistant/scripts/log_analysis/example.jexl",
+      "url": "https://mods.kadenmegarimi.id.vn/files/e492d6b210af660f57e4ace58fb84c18230d1c9e",
+      "sha1": "e492d6b210af660f57e4ace58fb84c18230d1c9e",
+      "size": 3495,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/crash_assistant/scripts/startup/example.jexl",
+      "url": "https://mods.kadenmegarimi.id.vn/files/ef0a9386e87bc61457902ec5b2953a6ab4254d6e",
+      "sha1": "ef0a9386e87bc61457902ec5b2953a6ab4254d6e",
+      "size": 4408,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/crash_assistant/config.toml",
+      "url": "https://mods.kadenmegarimi.id.vn/files/2a5129fcf6a6764175538385c8f2f88760864f32",
+      "sha1": "2a5129fcf6a6764175538385c8f2f88760864f32",
+      "size": 24221,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/essentialcommands/rules.txt",
+      "url": "https://mods.kadenmegarimi.id.vn/files/da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+      "size": 0,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/fabric/indigo-renderer.properties",
+      "url": "https://mods.kadenmegarimi.id.vn/files/f085c1c2cefa2a9b931f0711f27c20f6885edd16",
+      "sha1": "f085c1c2cefa2a9b931f0711f27c20f6885edd16",
+      "size": 260,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/badoptimizations.txt",
+      "url": "https://mods.kadenmegarimi.id.vn/files/9d854dd9d0ad9270a66195599c8ac650852b2bfb",
+      "sha1": "9d854dd9d0ad9270a66195599c8ac650852b2bfb",
+      "size": 3540,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/cwb.json",
+      "url": "https://mods.kadenmegarimi.id.vn/files/4a899a9c4875bf6a89bce19d41a0e403bcdcdef8",
+      "sha1": "4a899a9c4875bf6a89bce19d41a0e403bcdcdef8",
+      "size": 362,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/entityculling.json",
+      "url": "https://mods.kadenmegarimi.id.vn/files/71d872172923ba0b593d8654bfd596f9520ddc8b",
+      "sha1": "71d872172923ba0b593d8654bfd596f9520ddc8b",
+      "size": 2248,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/EssentialCommands.properties",
+      "url": "https://mods.kadenmegarimi.id.vn/files/e11ea36a2af51974af8b10c8edae5bd94f0adc76",
+      "sha1": "e11ea36a2af51974af8b10c8edae5bd94f0adc76",
+      "size": 2250,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/ferritecore.mixin.properties",
+      "url": "https://mods.kadenmegarimi.id.vn/files/8cec200d99bbe46689cbae8df75d62f4d52f68c1",
+      "sha1": "8cec200d99bbe46689cbae8df75d62f4d52f68c1",
+      "size": 1615,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/immediatelyfast.json",
+      "url": "https://mods.kadenmegarimi.id.vn/files/ae7b0e4e4ddeab6fe71db334b0a2c0ebb5c56472",
+      "sha1": "ae7b0e4e4ddeab6fe71db334b0a2c0ebb5c56472",
+      "size": 1023,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/lithium.properties",
+      "url": "https://mods.kadenmegarimi.id.vn/files/38f2993a7d80d0a6a25eb6182bd6898af24a16eb",
+      "sha1": "38f2993a7d80d0a6a25eb6182bd6898af24a16eb",
+      "size": 267,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/modmenu.json",
+      "url": "https://mods.kadenmegarimi.id.vn/files/950b2c888f4ddb3856ca65a58fd502a029c7f195",
+      "sha1": "950b2c888f4ddb3856ca65a58fd502a029c7f195",
+      "size": 848,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/MouseTweaks.cfg",
+      "url": "https://mods.kadenmegarimi.id.vn/files/651b3e4db2d430dc1da3566b2984b264061a6794",
+      "sha1": "651b3e4db2d430dc1da3566b2984b264061a6794",
+      "size": 135,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/mrityu_demo.properties",
+      "url": "https://mods.kadenmegarimi.id.vn/files/880cc203f9beb4ef2188772529ba0d311e997c48",
+      "sha1": "880cc203f9beb4ef2188772529ba0d311e997c48",
+      "size": 157,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/packetfixer.properties",
+      "url": "https://mods.kadenmegarimi.id.vn/files/bb4496ccaf248d9bdd1cc324bdcff95dffb010eb",
+      "sha1": "bb4496ccaf248d9bdd1cc324bdcff95dffb010eb",
+      "size": 553,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/pal.properties",
+      "url": "https://mods.kadenmegarimi.id.vn/files/77c56c36e498dd68d88f5585bbf4aa95419ab916",
+      "sha1": "77c56c36e498dd68d88f5585bbf4aa95419ab916",
+      "size": 216,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/rimulib.properties",
+      "url": "https://mods.kadenmegarimi.id.vn/files/28d49405a01bbc352e78d3ec87f846d8190fc495",
+      "sha1": "28d49405a01bbc352e78d3ec87f846d8190fc495",
+      "size": 74,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/sodium-fingerprint.json",
+      "url": "https://mods.kadenmegarimi.id.vn/files/40fdb1b05468ebc572b289637f116db712dd6243",
+      "sha1": "40fdb1b05468ebc572b289637f116db712dd6243",
+      "size": 427,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/sodium-mixins.properties",
+      "url": "https://mods.kadenmegarimi.id.vn/files/5455463ee999b945c1cff8ae90f2b705e19fb86c",
+      "sha1": "5455463ee999b945c1cff8ae90f2b705e19fb86c",
+      "size": 258,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/sodium-options.json",
+      "url": "https://mods.kadenmegarimi.id.vn/files/285a7515ed5810acfdaa254c42829aa83f446d9e",
+      "sha1": "285a7515ed5810acfdaa254c42829aa83f446d9e",
+      "size": 776,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/transition.json",
+      "url": "https://mods.kadenmegarimi.id.vn/files/8b50cd4b9956dc3443acd38e47f80e23ff7712f5",
+      "sha1": "8b50cd4b9956dc3443acd38e47f80e23ff7712f5",
+      "size": 97,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "config/trender.json",
+      "url": "https://mods.kadenmegarimi.id.vn/files/1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0",
+      "sha1": "1ecd2edb27bfbc69f24e0cd52d3a22f98bdce8f0",
+      "size": 47,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "mods/mrityu-demo-1.3.0-fabric.jar",
+      "url": "https://mods.kadenmegarimi.id.vn/files/d3af995722bc2ed9cb166605d5b1654c9e7c6f1f",
+      "sha1": "d3af995722bc2ed9cb166605d5b1654c9e7c6f1f",
+      "size": 30458826,
+      "mirrors": []
+    },
+    {
+      "path": "mods/rimulib-1.3.2-fabric.jar",
+      "url": "https://mods.kadenmegarimi.id.vn/files/83aa4b86889ac65f88046b077bcd0d8b8b13a538",
+      "sha1": "83aa4b86889ac65f88046b077bcd0d8b8b13a538",
+      "size": 3765155,
+      "mirrors": []
+    },
+    {
+      "path": "options.txt",
+      "url": "https://mods.kadenmegarimi.id.vn/files/cde7305b92508f7002626fe3560e783d34b8c6c4",
+      "sha1": "cde7305b92508f7002626fe3560e783d34b8c6c4",
+      "size": 5491,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    }
+  ],
+  "packCode": "mrityu"
+}
