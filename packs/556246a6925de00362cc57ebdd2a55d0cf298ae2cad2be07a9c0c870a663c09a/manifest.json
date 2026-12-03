@@ -380,6 +380,15 @@
       "sha1": "83aa4b86889ac65f88046b077bcd0d8b8b13a538",
       "size": 3765155,
       "mirrors": []
+    },
+    {
+      "path": "mods/notenoughcrashes-fabric-4.4.9+1.21.11.jar",
+      "url": "https://cdn.modrinth.com/data/yM94ont6/versions/C1S3kMbN/notenoughcrashes-fabric-4.4.9%2B1.21.11.jar?mr_download_reason=standalone&mr_game_version=1.21.11&mr_loader=fabric",
+      "sha1": "bd074fca3afb865fd21fccfc491056d1fe2c2e82",
+      "size": 604756,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/bd074fca3afb865fd21fccfc491056d1fe2c2e82"
+      ]
     }
   ],
   "packCode": "mrityu"
