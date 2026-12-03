@@ -359,10 +359,19 @@
       "mirrors": []
     },
     {
-      "path": "mods/mrityu-demo-1.3.0-fabric.jar",
-      "url": "https://mods.kadenmegarimi.id.vn/files/d3af995722bc2ed9cb166605d5b1654c9e7c6f1f",
-      "sha1": "d3af995722bc2ed9cb166605d5b1654c9e7c6f1f",
-      "size": 30458826,
+      "path": "options.txt",
+      "url": "https://mods.kadenmegarimi.id.vn/files/cde7305b92508f7002626fe3560e783d34b8c6c4",
+      "sha1": "cde7305b92508f7002626fe3560e783d34b8c6c4",
+      "size": 5491,
+      "once": true,
+      "optional": true,
+      "mirrors": []
+    },
+    {
+      "path": "mods/mrityu-demo-1.3.2-fabric.jar",
+      "url": "https://mods.kadenmegarimi.id.vn/files/d3786407f3d20ece33106f1e33f3de96f6a9c858",
+      "sha1": "d3786407f3d20ece33106f1e33f3de96f6a9c858",
+      "size": 33756087,
       "mirrors": []
     },
     {
@@ -370,15 +379,6 @@
       "url": "https://mods.kadenmegarimi.id.vn/files/83aa4b86889ac65f88046b077bcd0d8b8b13a538",
       "sha1": "83aa4b86889ac65f88046b077bcd0d8b8b13a538",
       "size": 3765155,
-      "mirrors": []
-    },
-    {
-      "path": "options.txt",
-      "url": "https://mods.kadenmegarimi.id.vn/files/cde7305b92508f7002626fe3560e783d34b8c6c4",
-      "sha1": "cde7305b92508f7002626fe3560e783d34b8c6c4",
-      "size": 5491,
-      "once": true,
-      "optional": true,
       "mirrors": []
     }
   ],
