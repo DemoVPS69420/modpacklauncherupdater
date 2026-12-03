@@ -389,6 +389,15 @@
       "mirrors": [
         "https://mods.kadenmegarimi.id.vn/files/bd074fca3afb865fd21fccfc491056d1fe2c2e82"
       ]
+    },
+    {
+      "path": "mods/mcwifipnp-2.0.8-1.21.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/RTWpcTBp/versions/TfZScYSR/mcwifipnp-2.0.8-1.21.11-fabric.jar?mr_download_reason=standalone&mr_game_version=1.21.11&mr_loader=fabric",
+      "sha1": "5fcb6a0578fa41cf8bda91ac21ce61d78acf15c0",
+      "size": 123477,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/5fcb6a0578fa41cf8bda91ac21ce61d78acf15c0"
+      ]
     }
   ],
   "packCode": "mrityu"
