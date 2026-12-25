@@ -26760,16 +26760,14 @@
   ],
   "branding": {
     "background": {
-      "url": "https://mods.kadenmegarimi.id.vn/branding/63f67ebe32d9891c76788829793a582b56e80dc7.png",
-      "sha1": "63f67ebe32d9891c76788829793a582b56e80dc7",
-      "size": 2232093,
-      "mirrors": []
+      "url": "https://raw.githubusercontent.com/DemoVPS69420/modpacklauncherupdater/b6ef0043e68cd41c3b034a84a57da347847985ec/branding/d12878e122ccbd28d736623b4c2d2b30b2827df1.png",
+      "sha1": "d12878e122ccbd28d736623b4c2d2b30b2827df1",
+      "size": 2539251
     },
     "logo": {
-      "url": "https://mods.kadenmegarimi.id.vn/branding/e4f17c8d05f233164dd738d878b7ea2a99aa480a.png",
-      "sha1": "e4f17c8d05f233164dd738d878b7ea2a99aa480a",
-      "size": 688327,
-      "mirrors": []
+      "url": "https://raw.githubusercontent.com/DemoVPS69420/modpacklauncherupdater/b6ef0043e68cd41c3b034a84a57da347847985ec/branding/13ac51c0c069d280d065bcff9b5f645130475b05.png",
+      "sha1": "13ac51c0c069d280d065bcff9b5f645130475b05",
+      "size": 211201
     }
   }
 }
