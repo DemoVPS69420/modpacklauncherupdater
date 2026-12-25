@@ -26721,6 +26721,41 @@
       "sha1": "f8d31da8aa272486e17325260c002154246aa649",
       "size": 219,
       "mirrors": []
+    },
+    {
+      "path": "shaderpacks/Ray-0.1.0a0-32fd0a4-nightly.zip",
+      "url": "https://mods.kadenmegarimi.id.vn/files/12904bd2da96a07332425ac44e3596dfe9b01af6",
+      "sha1": "12904bd2da96a07332425ac44e3596dfe9b01af6",
+      "size": 13658916,
+      "mirrors": []
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "url": "https://mods.kadenmegarimi.id.vn/files/ded6c8a98305f8aff90ef781e7585b33b8452cfd",
+      "sha1": "ded6c8a98305f8aff90ef781e7585b33b8452cfd",
+      "size": 1791406,
+      "mirrors": []
+    },
+    {
+      "path": "shaderpacks/photon_v1.4.zip",
+      "url": "https://mods.kadenmegarimi.id.vn/files/96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
+      "sha1": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
+      "size": 3857333,
+      "mirrors": []
+    },
+    {
+      "path": "shaderpacks/Shrimple_v0.12.zip",
+      "url": "https://mods.kadenmegarimi.id.vn/files/03f9a8e9c14f53a9c7ed33d89316ec930ab501cc",
+      "sha1": "03f9a8e9c14f53a9c7ed33d89316ec930ab501cc",
+      "size": 10884315,
+      "mirrors": []
+    },
+    {
+      "path": "shaderpacks/Solas Shader V3.10.zip",
+      "url": "https://mods.kadenmegarimi.id.vn/files/534929871c21c286619e15e3eecc5b6a8ebcd8ce",
+      "sha1": "534929871c21c286619e15e3eecc5b6a8ebcd8ce",
+      "size": 1274622,
+      "mirrors": []
     }
   ],
   "branding": {
