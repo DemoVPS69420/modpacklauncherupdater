@@ -26762,7 +26762,10 @@
       "path": "shaderpacks/Ray-0.1.0a0-32fd0a4-nightly.zip",
       "url": "https://raw.githubusercontent.com/DemoVPS69420/modpacklauncherupdater/cf818b3ed71c1ce0bf4f194b4e44313d93858692/overrides/shaderpacks/Ray-0.1.0a0-32fd0a4-nightly.zip",
       "sha1": "12904bd2da96a07332425ac44e3596dfe9b01af6",
-      "size": 13658916
+      "size": 13658916,
+      "mirrors": [
+        "https://mods.kadenmegarimi.id.vn/files/12904bd2da96a07332425ac44e3596dfe9b01af6"
+      ]
     }
   ],
   "branding": {
